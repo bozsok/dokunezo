@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- DokuNéző sötét téma színpaletta (Source/terv/főoldal/code.html alapján) -->
+    <color name="dn_surface">#11131B</color>
+    <color name="dn_surface_container_lowest">#0C0E16</color>
+    <color name="dn_surface_container_low">#191B23</color>
+    <color name="dn_surface_container">#1D1F27</color>
+    <color name="dn_surface_container_high">#282A32</color>
+    <color name="dn_on_surface">#E1E2ED</color>
+    <color name="dn_on_surface_variant">#C3C6D7</color>
+    <color name="dn_outline_variant">#434655</color>
+    <color name="dn_primary">#2563EB</color>
+    <color name="dn_on_primary">#EEEFFF</color>
+
+    <!-- Dokumentumtípus-jelvények (sötét módban kiegyensúlyozott kontraszt) -->
+    <color name="dn_doc_word">#93C5FD</color>
+    <color name="dn_doc_word_bg">#1E3A5F</color>
+    <color name="dn_doc_sheet">#86EFAC</color>
+    <color name="dn_doc_sheet_bg">#14432A</color>
+    <color name="dn_doc_slide">#FDBA74</color>
+    <color name="dn_doc_slide_bg">#5A2914</color>
+    <color name="dn_doc_pdf">#FCA5A5</color>
+    <color name="dn_doc_pdf_bg">#5C1D1D</color>
+</resources>

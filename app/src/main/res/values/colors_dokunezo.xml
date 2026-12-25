@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- DokuNéző világos téma színpaletta (Source/terv/főoldal/code.html alapján) -->
+    <color name="dn_surface">#FAF8FF</color>
+    <color name="dn_surface_container_lowest">#FFFFFF</color>
+    <color name="dn_surface_container_low">#F3F3FE</color>
+    <color name="dn_surface_container">#EDEDF9</color>
+    <color name="dn_surface_container_high">#E7E7F3</color>
+    <color name="dn_on_surface">#191B23</color>
+    <color name="dn_on_surface_variant">#434655</color>
+    <color name="dn_outline_variant">#C3C6D7</color>
+    <color name="dn_primary">#004AC6</color>
+    <color name="dn_on_primary">#FFFFFF</color>
+
+    <!-- Dokumentumtípus-jelvények -->
+    <color name="dn_doc_word">#1D4ED8</color>
+    <color name="dn_doc_word_bg">#DBEAFE</color>
+    <color name="dn_doc_sheet">#15803D</color>
+    <color name="dn_doc_sheet_bg">#DCFCE7</color>
+    <color name="dn_doc_slide">#C2410C</color>
+    <color name="dn_doc_slide_bg">#FFEDD5</color>
+    <color name="dn_doc_pdf">#B91C1C</color>
+    <color name="dn_doc_pdf_bg">#FEE2E2</color>
+</resources>

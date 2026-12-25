@@ -1,0 +1,13 @@
+# Harmadik féltől származó komponens – LibreOffice Viewer (LibreOfficeKit)
+
+- **Komponens**: LibreOffice Viewer for Android (`org.documentfoundation.libreoffice`)
+- **Verzió**: `26.2.7.3`
+- **versionCode**: `135`
+- **Architektúra (ABI)**: `arm64-v8a`
+- **Buildváltozat (F-Droid recept)**: `StrippedUIEditing`
+- **Forrástag**: `libreoffice-26.2.7.3` (https://github.com/LibreOffice/core/tree/libreoffice-26.2.7.3/android)
+- **Git commit (`versionrc` szerint)**: `08dfbf04dcac895fc3a8d30dbf5a00de1b9dda5e`
+- **APK forrása**: `https://f-droid.org/repo/org.documentfoundation.libreoffice_135.apk`
+- **APK mérete**: `87531289` bájt
+- **APK SHA-256**: `E921BFB14170824572EB1E33643538803681226427948C245084F5E6356C3775`
+- **Licenc**: Mozilla Public License 2.0 (MPL-2.0) – https://www.mozilla.org/en-US/MPL/2.0/

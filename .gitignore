@@ -1,0 +1,26 @@
+# Ideiglenes munkakönyvtár (letöltött referencia APK, kicsomagolt elemzőfájlok)
+.work/
+
+# Gradle / Android build kimenetek
+.gradle/
+build/
+app/build/
+captures/
+*.apk
+*.aab
+*.ap_
+
+# Helyi géphez kötött konfigurációk és titkok
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# IDE fájlok
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+#Egyéb
+Source/
